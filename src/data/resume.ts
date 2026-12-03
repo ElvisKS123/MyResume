@@ -167,6 +167,21 @@ const live = (href: string, label = "Open live app"): ProjectLink => ({ label, h
 
 export const projects: Project[] = [
   {
+    slug: "investrwanda",
+    name: "InvestRwanda",
+    kind: "Web app",
+    status: "live",
+    summary:
+      "A gateway that connects investors with investment opportunities in Rwanda, and helps them manage and grow their investments.",
+    details: [
+      "A gateway that connects investors with investment opportunities in Rwanda, across sectors such as Agriculture, Energy, ICT, Infrastructure, Manufacturing, Real Estate and Tourism.",
+      "Investors create an account, browse projects with business plans, capital requirements, risk levels and expected returns, filter deals by ROI, sector or location, and book meetings before investing.",
+      "Each investment is tracked separately in a personal dashboard. The platform does not hold investor funds: capital goes directly to project owners or contractors.",
+    ],
+    tags: ["TypeScript", "Vite"],
+    links: [live("https://investrwanda.vercel.app/")],
+  },
+  {
     slug: "vouchify",
     name: "Vouchify",
     kind: "Web app",
@@ -214,6 +229,22 @@ export const projects: Project[] = [
     ],
     tags: ["React", "TypeScript", "Tailwind CSS"],
     links: [live("https://smart-file-convert.vercel.app"), gh("ElvisKS123/Smart-File-Convert")],
+  },
+  {
+    slug: "rwanda-project-management-system",
+    name: "Rwanda Project Management System",
+    kind: "Web app",
+    status: "completed",
+    summary:
+      "A full-stack web application for managing government projects across ministries, with role-based access control and cross-ministry visibility.",
+    details: [
+      "A full-stack web application for managing government projects across ministries, with role-based access control (RBAC) and cross-ministry visibility.",
+      "Six user roles, from super admin and decision maker to ministry admin, project manager, auditor and viewer, each with its own permissions. All data requires sign-in, and every action is recorded in an audit log.",
+      "Users publish projects, progress updates and documents, with dashboards for budgets, project status and provinces.",
+      "Built with React, Vite, TanStack Query, Tailwind CSS and Radix UI on the front end, and Node.js, Express and PostgreSQL with JWT authentication on the back end, run with Docker and Nginx.",
+    ],
+    tags: ["React", "Node.js", "Express", "PostgreSQL", "Docker"],
+    links: [gh("ElvisSK123/RwandaProjectManagementSystem-app")],
   },
   {
     slug: "sokopop",
@@ -286,6 +317,22 @@ export const projects: Project[] = [
     ],
     tags: ["JavaScript", "Group Project"],
     links: [gh("hirwakelly869/JavaScript-GPA-Calculator---Group-Project", "View Code on GitHub")],
+  },
+  {
+    slug: "quick-pay",
+    name: "Quick Pay",
+    kind: "Prototype",
+    status: "prototype",
+    summary:
+      "Scan a QR code at a restaurant, bar or arena to order food and drinks with no wait, and pay with MTN MoMo, Airtel Money or card.",
+    details: [
+      "Scan a QR code at a restaurant, bar or arena to order food and drinks with no wait, and pay with MTN MoMo, Airtel Money or card.",
+      "Customers search and filter venues by category, browse each venue's menu, build a cart, check out, and get a QR receipt for their order.",
+      "Staff order scanning and an admin dashboard for menus, orders and analytics are planned next.",
+      "Built with React, TypeScript, Vite, Tailwind CSS and shadcn/ui.",
+    ],
+    tags: ["React", "TypeScript", "Tailwind CSS"],
+    links: [gh("ElvisSK123/quick-pay")],
   },
   {
     slug: "submission-reminder-app",
